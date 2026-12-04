@@ -51,5 +51,7 @@ python -m http.server 4173
 ## 贡献者
 
 - [@wfcsilence](https://github.com/wfcsilence) — 创意、内容与需求设计
-- [@workbuddy](https://github.com/workbuddy) — 场景实现、交互开发与自动化验收
-- [@stepfun](https://github.com/stepfun) — 模型能力支持
+- [stepfun-ai（阶跃星辰官方 GitHub 组织）](https://github.com/stepfun-ai) — 模型能力支持
+- [WorkBuddy（腾讯官方 AI 工作台）](https://www.workbuddy.cn/) — 场景实现、交互开发与自动化验收
+
+> 说明：阶跃星辰官网明确链接至其官方 GitHub 组织 `stepfun-ai`；WorkBuddy 暂未发现官方 GitHub 账号，故以官网作为官方署名链接。腾讯官方另维护评测仓库 [Tencent/workbuddy-bench](https://github.com/Tencent/workbuddy-bench)。
